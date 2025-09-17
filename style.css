@@ -1,0 +1,135 @@
+.body-bg
+{
+    background-color: #F7ECDE;
+}
+
+
+:root
+{
+    --PT :"PT Sans Caption", sans-serif;
+    --Righteous:"Righteous", sans-serif;
+    --Pacifico:"Pacifico", cursive;
+}
+
+
+body
+{
+    font-family: var(--PT);
+    font-weight: 700;
+}
+
+
+.form-control:focus {
+    border-color: #ffb759; 
+    box-shadow: 0 0 0 0.25rem rgba(247, 165, 89, 0.5); 
+}
+
+
+.form-control input {
+    height: 30px !important;
+}
+
+
+h1
+{   
+    width: fit-content;
+    font-family: var(--Pacifico);
+     font-size: clamp(1.5rem, 5vw, 3rem);
+    color: #352e28;
+  
+}
+
+
+h1::after
+{
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 20px;
+    background-color: #FEC260;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 0;
+    z-index: -1;
+    transition: all 1s;
+}
+
+
+h1:hover::after
+{   
+    height: 40px;
+}
+
+
+h1::selection {
+    background-color: #FEC260; 
+    color: #000; 
+}
+
+
+.dotted-line
+{
+     border-bottom: 2px dotted black; 
+    width: 100%;
+}
+
+
+.relate-color h2
+{
+    font-family: var(--Righteous);
+    font-size: 25px;
+    background-image: linear-gradient(to right, #3ca55c, #b5ac49);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+
+h2::selection {
+    background-color: #FEC260; 
+    color: #000; 
+}
+
+.relate-color i
+{     
+    font-size: 25px;
+}
+
+
+.relate-color .icon-1
+{
+    color: #3ca55c;
+}
+
+
+.relate-color .icon-2
+{
+   color: #b5ac49;
+}
+
+
+.button
+{   
+    width: 150px;
+    background-color: #d1512d;
+    cursor: pointer;
+}
+
+
+ .btn-green
+ { 
+    width: 100px;
+    background-color:#9eB23B ;
+   
+ } 
+
+ 
+ .btn-green:hover
+ {
+    background-color: #8a9c2e;
+    color: #fff;
+ }
+
+
+ .btn{
+    color: #fff;
+ }

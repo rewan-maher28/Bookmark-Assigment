@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookmark</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     <link href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@400;700&family=Pacifico&family=Righteous&display=swap" rel="stylesheet">
+     <link href="https://fonts.googleapis.com/css2?family=Bree+Serif&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="./image/5801789.png">
+ 
+
+
+</head>
+<body class="body-bg">
+    
+   <div class=" m-5  text-center mx-auto">
+    <h1 class="mx-auto d-inline-block  position-relative">Bookmarker</h1>
+   </div>
+ 
+
+<!-- Validation Modal -->
+<div class="modal fade" id="validationModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content p-3">
+      <div class="modal-header border-0">
+        <div class="d-flex gap-2">
+          <span class="rounded-circle bg-danger" style="width:15px;height:15px;"></span>
+          <span class="rounded-circle bg-warning" style="width:15px;height:15px;"></span>
+          <span class="rounded-circle bg-success" style="width:15px;height:15px;"></span>
+        </div>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <h5 class="h4" style=" font-family: Bree Serif", serif;>Site Name or Url is not valid, Please follow the rules below :</h5>
+        <ul class="mt-3">
+            <div class="d-flex">
+                <i class="fa-regular fa-circle-right p-2"></i>
+                <li > Site name must contain at least 3 characters</li>
+            </div>
+           <div class="d-flex">
+              <i class="fa-regular fa-circle-right p-2 fs-5"></i>
+              <li>Site URL must be a valid one</li>
+           </div>
+          
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- <=======================dotted-line=============================> -->
+<div class="container">
+    <div class="row">
+        <div class="col-md-12">
+            <div class="dotted-line"></div>
+        </div>
+    </div>
+</div>
+
+
+<div class="container">
+    <div class="row">
+        <div class="col-md-12">
+            <div class="d-flex flex-row text-center mt-3  justify-content-center align-items-center relate-color">
+                <i class="fa-solid fa-bookmark mb-2 icon-1"></i><h2 class="mx-2">Bookmark your favorite sites </h2><i class="fa-solid fa-bookmark mb-2 icon-2"></i>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="container">
+  <div>
+     <label for="bookmarkname font">
+     <i class="fa-solid fa-book-bookmark"></i>
+        Site Name
+    </label>
+    <input type="text" class="form-control mt-2 mb-4 " id="bookmarkname" placeholder="Bookmark Name" onkeydown="nameregex()">
+   
+ </div>
+   
+ <div>
+    <label for="wesiteurl">
+     <i class="fa-solid fa-link"></i>
+       Site URL
+    </label>
+  <input type="text" class="form-control mt-2" id="wesiteurl" placeholder="Website URL" oninput="urlregex()">
+ </div>
+</div>
+
+
+<div class="w-100 text-center my-4">
+    <button class="btn btn-danger button mb-3 " onclick="addUrl()">Submit</button>
+ </div>
+
+<div class="container">
+    <div class="row">
+        <div class="col-md-12">
+            <div class="dotted-line"></div>
+        </div>
+    </div>
+</div>
+
+<div class="container">
+    <div class="row">
+        <div class="col-md-12 m-auto mt-4">
+            <table class="table">
+                <thead class="text-center">
+                    <th>Index</th>
+                    <th>Website Name</th>
+                    <th>Visit</th>
+                    <th>Delete</th>
+                </thead>
+                <tbody id="rowdata" class="text-center">
+                   
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+
+ <script src="bootstrap.bundle.min.js"></script>
+ <script src="main.js"></script>
+
+</body>
+</html>
